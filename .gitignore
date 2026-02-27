@@ -1,0 +1,16 @@
+# 敏感信息
+.env
+NS_COOKIE
+
+# 原始数据（体积大且含完整信息，不公开）
+ruling_raw.json
+ruling_clean.json
+
+# 依赖
+node_modules/
+package.json
+package-lock.json
+
+# 脚本（爬虫逻辑不公开）
+crawler.js
+encrypt.js

@@ -1,0 +1,4 @@
+/shards/*
+  Content-Type: application/octet-stream
+  Content-Disposition: attachment
+  Access-Control-Allow-Origin: https://www.nodeseek.com
